@@ -1,0 +1,28 @@
+{
+  "id": "screensaver",
+  "name": "Screensaver",
+  "description": "For when nobody's using the frame: a night aquarium, a sky full of sleepy animals, and numbers jumping on a bed. Each tells the time, and something happens wherever you touch it.",
+  "version": "1.0.0",
+  "contract": 1,
+  "views": [{ "id": "scene", "sizes": ["screensaver"] }],
+  "settings": [
+    {
+      "id": "scene", "label": "Scene", "type": "choice",
+      "options": [
+        { "value": "all", "label": "All three, a new one every 15 minutes" },
+        { "value": "aquarium", "label": "Night aquarium" },
+        { "value": "sky", "label": "Sleepy sky" },
+        { "value": "bed", "label": "Numbers on the bed" }
+      ]
+    },
+    { "id": "clock", "label": "Show the time", "type": "switch", "default": true },
+    {
+      "id": "hours", "label": "Hours", "type": "choice",
+      "options": [
+        { "value": "auto", "label": "Same as this screen" },
+        { "value": "12", "label": "12 hour (3:00)" },
+        { "value": "24", "label": "24 hour (15:00)" }
+      ]
+    }
+  ]
+}
