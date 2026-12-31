@@ -75,3 +75,7 @@ anyone touching it. White all the time would be 100%. These are pixel values; as
 | Numbers on the bed | 15% | 24% | 35% |
 
 To release a version, change `version` in `module.json`, commit, and tag the commit with the same number, like `v1.0.0`.
+
+## Licence
+
+[MIT](LICENSE).
